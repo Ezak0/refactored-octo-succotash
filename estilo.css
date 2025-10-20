@@ -1,0 +1,71 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #0b0b0f;
+    overflow: hidden;
+    font-family: 'Orbitron', sans-serif;
+    color: #cfcfcf;
+    user-select: none;
+}
+
+canvas {
+    display: block;
+    margin: 0 auto;
+    background: #0b0b0f;
+}
+
+#menu {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: #a0a0ff;
+    text-shadow: 0 0 15px #5f5fff;
+    opacity: 0;
+    transition: 1.5s;
+}
+
+#menu h1 {
+    font-size: 48px;
+    margin-bottom: 20px;
+}
+
+#menu p {
+    font-size: 18px;
+    margin-bottom: 20px;
+    line-height: 1.5;
+    max-width: 500px;
+}
+
+#menu button {
+    background: #151527;
+    border: 2px solid #5f5fff;
+    color: #bcbcff;
+    font-size: 20px;
+    padding: 10px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: .3s;
+    margin: 5px;
+    display: none;
+}
+
+#menu button:hover {
+    background: #5f5fff;
+    color: #0b0b0f;
+    box-shadow: 0 0 20px #5f5fff;
+}
+
+#pontuacao {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    color: #a0a0ff;
+    font-size: 22px;
+    text-shadow: 0 0 10px #5f5fff;
+}
